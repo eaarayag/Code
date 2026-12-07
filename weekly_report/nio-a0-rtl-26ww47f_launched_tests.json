@@ -1,5 +1,5 @@
 {
-  "feeder_running": true,
+  "feeder_running": false,
   "launched": [
     "imh_ijtag_basic_tap_tests_continuity_tap_ibl",
     "imh_ijtag_basic_tap_tests_continuity_tap_ibl_2",
