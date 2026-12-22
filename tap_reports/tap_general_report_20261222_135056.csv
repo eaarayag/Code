@@ -764,26 +764,26 @@ Partition Level,parc2cscbra,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests res
 Partition Level,parc2cscbra,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,PASS,Marco Salas,nio_c2c-a0-26ww50a
 Partition Level,parc2cscbra,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,PASS,Marco Salas,nio_c2c-a0-26ww50a
 Partition Level,parc2cscbra,icl_verify_dft,[NWP] TAP: icl verify dft,PASS,Marco Salas,nio_c2c-a0-26ww50a
-Partition Level,pard2d1chnl,ijtag_basic_tap_tests_tlr_reset,[NWP] TAP: tap tests tlr reset,NOT_LAUNCHED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1chnl,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1chnl,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1chnl,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1chnl,icl_verify_dft,[NWP] TAP: icl verify dft,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1misc,ijtag_basic_tap_tests_tlr_reset,[NWP] TAP: tap tests tlr reset,NOT_LAUNCHED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1misc,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1misc,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1misc,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1misc,icl_verify_dft,[NWP] TAP: icl verify dft,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1uladda0,ijtag_basic_tap_tests_tlr_reset,[NWP] TAP: tap tests tlr reset,NOT_LAUNCHED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1uladda0,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1uladda0,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1uladda0,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1uladda0,icl_verify_dft,[NWP] TAP: icl verify dft,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1uladda1,ijtag_basic_tap_tests_tlr_reset,[NWP] TAP: tap tests tlr reset,NOT_LAUNCHED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1uladda1,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1uladda1,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1uladda1,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1uladda1,icl_verify_dft,[NWP] TAP: icl verify dft,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
+Partition Level,pard2d1chnl,ijtag_basic_tap_tests_tlr_reset,[NWP] TAP: tap tests tlr reset,NOT_LAUNCHED,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1chnl,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1chnl,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1chnl,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1chnl,icl_verify_dft,[NWP] TAP: icl verify dft,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1misc,ijtag_basic_tap_tests_tlr_reset,[NWP] TAP: tap tests tlr reset,NOT_LAUNCHED,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1misc,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,FAIL,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1misc,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1misc,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1misc,icl_verify_dft,[NWP] TAP: icl verify dft,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1uladda0,ijtag_basic_tap_tests_tlr_reset,[NWP] TAP: tap tests tlr reset,NOT_LAUNCHED,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1uladda0,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1uladda0,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1uladda0,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1uladda0,icl_verify_dft,[NWP] TAP: icl verify dft,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1uladda1,ijtag_basic_tap_tests_tlr_reset,[NWP] TAP: tap tests tlr reset,NOT_LAUNCHED,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1uladda1,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1uladda1,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1uladda1,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1uladda1,icl_verify_dft,[NWP] TAP: icl verify dft,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
 Stack Level,memstack,memstack_mc_cluster_parmcmisc_ijtag_basic_tap_tests_tlr_reset,memstack_mc_cluster_parmcmisc_ijtag_basic_tap_tests_tlr_reset,FAIL,UNKNOWN,nio_mc-a0-26ww50c
 Stack Level,memstack,memstack_mc_cluster_parmcmse_ijtag_basic_tap_tests_tlr_reset,memstack_mc_cluster_parmcmse_ijtag_basic_tap_tests_tlr_reset,FAIL,UNKNOWN,nio_mc-a0-26ww50c
 Stack Level,memstack,memstack_mc_cluster_parmccore_ijtag_basic_tap_tests_tlr_reset,memstack_mc_cluster_parmccore_ijtag_basic_tap_tests_tlr_reset,FAIL,UNKNOWN,nio_mc-a0-26ww50c
@@ -847,14 +847,14 @@ Partition Level,parmioasf_uio_0,icl_verify_dft,[NWP] TAP: icl verify dft,PASS,Na
 Stack Level,parmioasf_uio_0,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,QUEUED,Natalia Abarca,nio_uio-a0-26ww50b
 Stack Level,parmioasf_uio_0,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,QUEUED,Natalia Abarca,nio_uio-a0-26ww50b
 Stack Level,parmioasf_uio_0,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,QUEUED,Natalia Abarca,nio_uio-a0-26ww50b
-Partition Level,parmioasf_uio_1,ijtag_basic_tap_tests_tlr_reset,[NWP] TAP: tap tests tlr reset,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmioasf_uio_1,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmioasf_uio_1,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmioasf_uio_1,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmioasf_uio_1,icl_verify_dft,[NWP] TAP: icl verify dft,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmioasf_uio_1,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmioasf_uio_1,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmioasf_uio_1,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmioasf_uio_1,ijtag_basic_tap_tests_tlr_reset,[NWP] TAP: tap tests tlr reset,FAIL,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmioasf_uio_1,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmioasf_uio_1,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmioasf_uio_1,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmioasf_uio_1,icl_verify_dft,[NWP] TAP: icl verify dft,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,parmioasf_uio_1,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,parmioasf_uio_1,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,FAIL,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,parmioasf_uio_1,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,FAIL,SathyahX Sv,nio_uio-a0-26ww50b
 Partition Level,parmiocpc_uio_0,ijtag_basic_tap_tests_tlr_reset,[NWP] TAP: tap tests tlr reset,PASS,Natalia Abarca,nio_uio-a0-26ww50b
 Partition Level,parmiocpc_uio_0,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,PASS,Natalia Abarca,nio_uio-a0-26ww50b
 Partition Level,parmiocpc_uio_0,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,PASS,Natalia Abarca,nio_uio-a0-26ww50b
@@ -895,14 +895,14 @@ Partition Level,parmiofblprxfcrarbmux_uio_0,icl_verify_dft,[NWP] TAP: icl verify
 Stack Level,parmiofblprxfcrarbmux_uio_0,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,NOT_LAUNCHED,Sebastian Porras,nio_uio-a0-26ww50b
 Stack Level,parmiofblprxfcrarbmux_uio_0,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,NOT_LAUNCHED,Sebastian Porras,nio_uio-a0-26ww50b
 Stack Level,parmiofblprxfcrarbmux_uio_0,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,NOT_LAUNCHED,Sebastian Porras,nio_uio-a0-26ww50b
-Partition Level,parmiofblprxfcrarbmux_uio_1,ijtag_basic_tap_tests_tlr_reset,[NWP] TAP: tap tests tlr reset,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiofblprxfcrarbmux_uio_1,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiofblprxfcrarbmux_uio_1,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiofblprxfcrarbmux_uio_1,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiofblprxfcrarbmux_uio_1,icl_verify_dft,[NWP] TAP: icl verify dft,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmiofblprxfcrarbmux_uio_1,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmiofblprxfcrarbmux_uio_1,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmiofblprxfcrarbmux_uio_1,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblprxfcrarbmux_uio_1,ijtag_basic_tap_tests_tlr_reset,[NWP] TAP: tap tests tlr reset,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblprxfcrarbmux_uio_1,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblprxfcrarbmux_uio_1,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblprxfcrarbmux_uio_1,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblprxfcrarbmux_uio_1,icl_verify_dft,[NWP] TAP: icl verify dft,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,parmiofblprxfcrarbmux_uio_1,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,parmiofblprxfcrarbmux_uio_1,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,FAIL,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,parmiofblprxfcrarbmux_uio_1,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,FAIL,SathyahX Sv,nio_uio-a0-26ww50b
 Partition Level,parmiofblptx,ijtag_basic_tap_tests_tlr_reset,[NWP] TAP: tap tests tlr reset,PASS,Sebastian Porras,nio_uio-a0-26ww50b
 Partition Level,parmiofblptx,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,PASS,Sebastian Porras,nio_uio-a0-26ww50b
 Partition Level,parmiofblptx,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,PASS,Sebastian Porras,nio_uio-a0-26ww50b
@@ -919,14 +919,14 @@ Partition Level,parmiofblptx_uio_0,ijtag_basic_tap_tests_reset,[NWP] TAP: tap te
 Partition Level,parmiofblptx_uio_0,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,NOT_LAUNCHED,Sebastian Porras,nio_uio-a0-26ww50b
 Stack Level,parmiofblptx_uio_0,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,NOT_LAUNCHED,Sebastian Porras,nio_uio-a0-26ww50b
 Stack Level,parmiofblptx_uio_0,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,NOT_LAUNCHED,Sebastian Porras,nio_uio-a0-26ww50b
-Partition Level,parmiofblptx_uio_1,ijtag_basic_tap_tests_tlr_reset,[NWP] TAP: tap tests tlr reset,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiofblptx_uio_1,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiofblptx_uio_1,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiofblptx_uio_1,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiofblptx_uio_1,icl_verify_dft,[NWP] TAP: icl verify dft,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmiofblptx_uio_1,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmiofblptx_uio_1,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmiofblptx_uio_1,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblptx_uio_1,ijtag_basic_tap_tests_tlr_reset,[NWP] TAP: tap tests tlr reset,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblptx_uio_1,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblptx_uio_1,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblptx_uio_1,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblptx_uio_1,icl_verify_dft,[NWP] TAP: icl verify dft,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,parmiofblptx_uio_1,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,FAIL,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,parmiofblptx_uio_1,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,FAIL,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,parmiofblptx_uio_1,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,PASS,SathyahX Sv,nio_uio-a0-26ww50b
 Partition Level,parmiofblpvnpipeac_uio_0,ijtag_basic_tap_tests_tlr_reset,[NWP] TAP: tap tests tlr reset,PASS,Maria Perez,nio_uio-a0-26ww50b
 Partition Level,parmiofblpvnpipeac_uio_0,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,PASS,Maria Perez,nio_uio-a0-26ww50b
 Partition Level,parmiofblpvnpipeac_uio_0,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,PASS,Maria Perez,nio_uio-a0-26ww50b
@@ -935,14 +935,14 @@ Stack Level,parmiofblpvnpipeac_uio_0,ijtag_basic_tap_tests_reset,[NWP] TAP: tap 
 Stack Level,parmiofblpvnpipeac_uio_0,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,QUEUED,Maria Perez,nio_uio-a0-26ww50b
 Stack Level,parmiofblpvnpipeac_uio_0,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,QUEUED,Maria Perez,nio_uio-a0-26ww50b
 Partition Level,parmiofblpvnpipeac_uio_0,icl_verify_dft,[NWP] TAP: icl verify dft,PASS,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiofblpvnpipeac_uio_1,ijtag_basic_tap_tests_tlr_reset,[NWP] TAP: tap tests tlr reset,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiofblpvnpipeac_uio_1,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiofblpvnpipeac_uio_1,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiofblpvnpipeac_uio_1,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiofblpvnpipeac_uio_1,icl_verify_dft,[NWP] TAP: icl verify dft,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmiofblpvnpipeac_uio_1,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmiofblpvnpipeac_uio_1,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmiofblpvnpipeac_uio_1,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblpvnpipeac_uio_1,ijtag_basic_tap_tests_tlr_reset,[NWP] TAP: tap tests tlr reset,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblpvnpipeac_uio_1,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblpvnpipeac_uio_1,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblpvnpipeac_uio_1,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblpvnpipeac_uio_1,icl_verify_dft,[NWP] TAP: icl verify dft,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,parmiofblpvnpipeac_uio_1,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,FAIL,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,parmiofblpvnpipeac_uio_1,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,parmiofblpvnpipeac_uio_1,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,FAIL,SathyahX Sv,nio_uio-a0-26ww50b
 Partition Level,parmiohap_uio_0,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,PASS,Mario Alpizar,nio_uio-a0-26ww50b
 Stack Level,parmiohap_uio_0,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,PASS,Mario Alpizar,nio_uio-a0-26ww50b
 Partition Level,parmiohap_uio_0,ijtag_basic_tap_tests_tlr_reset,[NWP] TAP: tap tests tlr reset,PASS,Sebastian Porras,nio_uio-a0-26ww50b
@@ -982,14 +982,14 @@ Stack Level,parmiomisc_uio_0_group2,ijtag_basic_tap_tests_continuity,[NWP] TAP: 
 Stack Level,parmiomisc_uio_0_group3,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,PASS,Bhanu Vattikuti,nio_uio-a0-26ww50b
 Stack Level,parmiomisc_uio_0_group3,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,PASS,Bhanu Vattikuti,nio_uio-a0-26ww50b
 Stack Level,parmiomisc_uio_0_group3,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,PASS,Bhanu Vattikuti,nio_uio-a0-26ww50b
-Partition Level,parmiomisc_uio_1,ijtag_basic_tap_tests_tlr_reset,[NWP] TAP: tap tests tlr reset,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiomisc_uio_1,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiomisc_uio_1,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiomisc_uio_1,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiomisc_uio_1,icl_verify_dft,[NWP] TAP: icl verify dft,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmiomisc_uio_1,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmiomisc_uio_1,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmiomisc_uio_1,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiomisc_uio_1,ijtag_basic_tap_tests_tlr_reset,[NWP] TAP: tap tests tlr reset,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiomisc_uio_1,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiomisc_uio_1,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiomisc_uio_1,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiomisc_uio_1,icl_verify_dft,[NWP] TAP: icl verify dft,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,parmiomisc_uio_1,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,FAIL,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,parmiomisc_uio_1,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,parmiomisc_uio_1,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,PASS,SathyahX Sv,nio_uio-a0-26ww50b
 Partition Level,parmiootc_uio_0,ijtag_basic_tap_tests_tlr_reset,[NWP] TAP: tap tests tlr reset,PASS,Sebastian Porras,nio_uio-a0-26ww50b
 Partition Level,parmiootc_uio_0,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,PASS,Sebastian Porras,nio_uio-a0-26ww50b
 Partition Level,parmiootc_uio_0,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,PASS,Sebastian Porras,nio_uio-a0-26ww50b
@@ -1030,14 +1030,14 @@ Partition Level,parmiopcie6ttidecee_uio_0,icl_verify_dft,[NWP] TAP: icl verify d
 Stack Level,parmiopcie6ttidecee_uio_0,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,PASS,Sebastian Porras,nio_uio-a0-26ww50b
 Stack Level,parmiopcie6ttidecee_uio_0,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,PASS,Sebastian Porras,nio_uio-a0-26ww50b
 Stack Level,parmiopcie6ttidecee_uio_0,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,PASS,Sebastian Porras,nio_uio-a0-26ww50b
-Partition Level,parmiopcie6ttidecee_uio_1,ijtag_basic_tap_tests_tlr_reset,[NWP] TAP: tap tests tlr reset,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiopcie6ttidecee_uio_1,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiopcie6ttidecee_uio_1,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiopcie6ttidecee_uio_1,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiopcie6ttidecee_uio_1,icl_verify_dft,[NWP] TAP: icl verify dft,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmiopcie6ttidecee_uio_1,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmiopcie6ttidecee_uio_1,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmiopcie6ttidecee_uio_1,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiopcie6ttidecee_uio_1,ijtag_basic_tap_tests_tlr_reset,[NWP] TAP: tap tests tlr reset,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiopcie6ttidecee_uio_1,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiopcie6ttidecee_uio_1,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiopcie6ttidecee_uio_1,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiopcie6ttidecee_uio_1,icl_verify_dft,[NWP] TAP: icl verify dft,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,parmiopcie6ttidecee_uio_1,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,parmiopcie6ttidecee_uio_1,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,FAIL,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,parmiopcie6ttidecee_uio_1,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,FAIL,SathyahX Sv,nio_uio-a0-26ww50b
 Partition Level,parmiostaticmux_uio_0,ijtag_basic_tap_tests_tlr_reset,[NWP] TAP: tap tests tlr reset,PASS,Maria Perez,nio_uio-a0-26ww50b
 Partition Level,parmiostaticmux_uio_0,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,PASS,Maria Perez,nio_uio-a0-26ww50b
 Partition Level,parmiostaticmux_uio_0,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,PASS,Maria Perez,nio_uio-a0-26ww50b
@@ -1054,11 +1054,22 @@ Stack Level,parmioula_uio_0,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests res
 Partition Level,parmioula_uio_0,icl_verify_dft,[NWP] TAP: icl verify dft,PASS,SathyahX Sv,nio_uio-a0-26ww50b
 Partition Level,parmioula_uio_0,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,PASS,Sebastian Porras,nio_uio-a0-26ww50b
 Stack Level,parmioula_uio_0,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,PASS,Sebastian Porras,nio_uio-a0-26ww50b
-Partition Level,parmioula_uio_1,ijtag_basic_tap_tests_tlr_reset,[NWP] TAP: tap tests tlr reset,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmioula_uio_1,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmioula_uio_1,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmioula_uio_1,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmioula_uio_1,icl_verify_dft,[NWP] TAP: icl verify dft,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmioula_uio_1,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmioula_uio_1,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmioula_uio_1,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmioula_uio_1,ijtag_basic_tap_tests_tlr_reset,[NWP] TAP: tap tests tlr reset,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmioula_uio_1,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmioula_uio_1,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmioula_uio_1,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmioula_uio_1,icl_verify_dft,[NWP] TAP: icl verify dft,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,parmioula_uio_1,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,parmioula_uio_1,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,FAIL,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,parmioula_uio_1,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,FAIL,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,uio_e,uio_e_ijtag_fblptopac_uio_1_parmiofblpvnpipeac_uio_1_basic_tap_tests_tlr_reset,uio_e_ijtag_fblptopac_uio_1_parmiofblpvnpipeac_uio_1_basic_tap_tests_tlr_reset,FAIL,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,uio_e,uio_e_ijtag_parmioula_uio_1_basic_tap_tests_tlr_reset,uio_e_ijtag_parmioula_uio_1_basic_tap_tests_tlr_reset,FAIL,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,uio_e,ijtag_basic_tap_tests_reset,[NWP] TAP: tap tests reset,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,uio_e,uio_e_ijtag_parmiopcie6ttidecee_uio_1_basic_tap_tests_tlr_reset,uio_e_ijtag_parmiopcie6ttidecee_uio_1_basic_tap_tests_tlr_reset,FAIL,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,uio_e,uio_e_ijtag_fblptopac_uio_1_parmiofblprxfcrarbmux_uio_1_basic_tap_tests_tlr_reset,uio_e_ijtag_fblptopac_uio_1_parmiofblprxfcrarbmux_uio_1_basic_tap_tests_tlr_reset,FAIL,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,uio_e,ijtag_basic_tap_tests_continuity,[NWP] TAP: tap tests continuity,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,uio_e,uio_e_ijtag_basic_tap_tests_tlr_reset,uio_e_ijtag_basic_tap_tests_tlr_reset,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,uio_e,uio_e_ijtag_parmioasf_uio_1_basic_tap_tests_tlr_reset,uio_e_ijtag_parmioasf_uio_1_basic_tap_tests_tlr_reset,FAIL,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,uio_e,uio_e_ijtag_fblptopac_uio_1_parmiofblptx_uio_1_basic_tap_tests_tlr_reset,uio_e_ijtag_fblptopac_uio_1_parmiofblptx_uio_1_basic_tap_tests_tlr_reset,FAIL,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,uio_e,ijtag_basic_tap_tests_rw_access,[NWP] TAP: tap tests rw access,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,uio_e,uio_e_ijtag_parmiomisc_uio_1_basic_tap_tests_tlr_reset,uio_e_ijtag_parmiomisc_uio_1_basic_tap_tests_tlr_reset,FAIL,SathyahX Sv,nio_uio-a0-26ww50b
