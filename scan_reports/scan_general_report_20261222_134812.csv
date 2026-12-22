@@ -1635,59 +1635,59 @@ Stack Level,parc2cscbra9,c2c_stack_retarget_atspeed_edt_edt_low_internal_serial_
 Stack Level,parc2cscbra9,c2c_stack_retarget_stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,PASS,Sebastian Porras,nio_c2c-a0-26ww50a
 Stack Level,parc2cscbra9,c2c_stack_retarget_stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,PASS,Emmanuel Araya,nio_c2c-a0-26ww50a
 Stack Level,parc2cscbra9,c2c_stack_retarget_stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,PASS,Emmanuel Araya,nio_c2c-a0-26ww50a
-Stack Level,d2d1,ssn_continuity,[NWP] SSN: continuity,QUEUED,Sebastian Porras,nio_d2d-a0-26ww50b
-Partition Level,pard2d1chnl,atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Stack Level,pard2d1chnl,d2d1_retarget_atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Stack Level,pard2d1chnl,d2d1_retarget_stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,QUEUED,Sebastian Porras,nio_d2d-a0-26ww50b
-Stack Level,pard2d1chnl,d2d1_retarget_stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Stack Level,pard2d1chnl,d2d1_retarget_stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1chnl,scan_ctlr_stuckat_edt_bypass_low_internal_scandump,[NWP] scan: scandump,NOT_LAUNCHED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1chnl,ssn_continuity,[NWP] SSN: continuity,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1chnl,stuckat_edt_bypass_low_internal_burnin_watchdog_cap_on,[NWP] scan: Burnin,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1chnl,stuckat_edt_bypass_low_internal_serial_chain,[NWP] scan: edtbyp cont proxy,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1chnl,stuckat_edt_bypass_low_internal_serial_scan,[NWP] scan: edtbyp stuckat proxy,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1chnl,stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1chnl,stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1chnl,stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1misc,atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Stack Level,pard2d1misc,d2d1_retarget_atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Stack Level,pard2d1misc,d2d1_retarget_stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,QUEUED,Sebastian Porras,nio_d2d-a0-26ww50b
-Stack Level,pard2d1misc,d2d1_retarget_stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Stack Level,pard2d1misc,d2d1_retarget_stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1misc,scan_ctlr_stuckat_edt_bypass_low_internal_scandump,[NWP] scan: scandump,NOT_LAUNCHED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1misc,ssn_continuity,[NWP] SSN: continuity,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1misc,stuckat_edt_bypass_low_internal_burnin_watchdog_cap_on,[NWP] scan: Burnin,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1misc,stuckat_edt_bypass_low_internal_serial_chain,[NWP] scan: edtbyp cont proxy,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1misc,stuckat_edt_bypass_low_internal_serial_scan,[NWP] scan: edtbyp stuckat proxy,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1misc,stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1misc,stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1misc,stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1uladda0,atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Stack Level,pard2d1uladda0,d2d1_retarget_atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Stack Level,pard2d1uladda0,d2d1_retarget_stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,QUEUED,Sebastian Porras,nio_d2d-a0-26ww50b
-Stack Level,pard2d1uladda0,d2d1_retarget_stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Stack Level,pard2d1uladda0,d2d1_retarget_stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1uladda0,scan_ctlr_stuckat_edt_bypass_low_internal_scandump,[NWP] scan: scandump,NOT_LAUNCHED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1uladda0,ssn_continuity,[NWP] SSN: continuity,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1uladda0,stuckat_edt_bypass_low_internal_burnin_watchdog_cap_on,[NWP] scan: Burnin,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1uladda0,stuckat_edt_bypass_low_internal_serial_chain,[NWP] scan: edtbyp cont proxy,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1uladda0,stuckat_edt_bypass_low_internal_serial_scan,[NWP] scan: edtbyp stuckat proxy,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1uladda0,stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1uladda0,stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1uladda0,stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1uladda1,atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Stack Level,pard2d1uladda1,d2d1_retarget_atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Stack Level,pard2d1uladda1,d2d1_retarget_stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,QUEUED,Sebastian Porras,nio_d2d-a0-26ww50b
-Stack Level,pard2d1uladda1,d2d1_retarget_stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Stack Level,pard2d1uladda1,d2d1_retarget_stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1uladda1,scan_ctlr_stuckat_edt_bypass_low_internal_scandump,[NWP] scan: scandump,NOT_LAUNCHED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1uladda1,ssn_continuity,[NWP] SSN: continuity,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1uladda1,stuckat_edt_bypass_low_internal_burnin_watchdog_cap_on,[NWP] scan: Burnin,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1uladda1,stuckat_edt_bypass_low_internal_serial_chain,[NWP] scan: edtbyp cont proxy,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1uladda1,stuckat_edt_bypass_low_internal_serial_scan,[NWP] scan: edtbyp stuckat proxy,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1uladda1,stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1uladda1,stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
-Partition Level,pard2d1uladda1,stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,QUEUED,SathyahX Sv,nio_d2d-a0-26ww50b
+Stack Level,d2d1,ssn_continuity,[NWP] SSN: continuity,PASS,Sebastian Porras,nio_d2d-a0-26ww49b
+Partition Level,pard2d1chnl,atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Stack Level,pard2d1chnl,d2d1_retarget_atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Stack Level,pard2d1chnl,d2d1_retarget_stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,PASS,Sebastian Porras,nio_d2d-a0-26ww49b
+Stack Level,pard2d1chnl,d2d1_retarget_stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Stack Level,pard2d1chnl,d2d1_retarget_stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1chnl,pard2d1chnl_ub_i_ult_scan_ctlr_stuckat_edt_bypass_low_internal_scandump,[NWP] scan: scandump,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1chnl,ssn_continuity,[NWP] SSN: continuity,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1chnl,stuckat_edt_bypass_low_internal_burnin_watchdog_cap_on,[NWP] scan: Burnin,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1chnl,stuckat_edt_bypass_low_internal_serial_chain,[NWP] scan: edtbyp cont proxy,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1chnl,stuckat_edt_bypass_low_internal_serial_scan,[NWP] scan: edtbyp stuckat proxy,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1chnl,stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1chnl,stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1chnl,stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1misc,atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Stack Level,pard2d1misc,d2d1_retarget_atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Stack Level,pard2d1misc,d2d1_retarget_stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,PASS,Sebastian Porras,nio_d2d-a0-26ww49b
+Stack Level,pard2d1misc,d2d1_retarget_stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Stack Level,pard2d1misc,d2d1_retarget_stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1misc,pard2d1misc_ub_i_ult_scan_ctlr_stuckat_edt_bypass_low_internal_scandump,[NWP] scan: scandump,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1misc,ssn_continuity,[NWP] SSN: continuity,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1misc,stuckat_edt_bypass_low_internal_burnin_watchdog_cap_on,[NWP] scan: Burnin,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1misc,stuckat_edt_bypass_low_internal_serial_chain,[NWP] scan: edtbyp cont proxy,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1misc,stuckat_edt_bypass_low_internal_serial_scan,[NWP] scan: edtbyp stuckat proxy,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1misc,stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1misc,stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1misc,stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1uladda0,atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Stack Level,pard2d1uladda0,d2d1_retarget_atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Stack Level,pard2d1uladda0,d2d1_retarget_stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,PASS,Sebastian Porras,nio_d2d-a0-26ww49b
+Stack Level,pard2d1uladda0,d2d1_retarget_stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Stack Level,pard2d1uladda0,d2d1_retarget_stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1uladda0,pard2d1uladda0_ub_i_ult_scan_ctlr_stuckat_edt_bypass_low_internal_scandump,[NWP] scan: scandump,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1uladda0,ssn_continuity,[NWP] SSN: continuity,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1uladda0,stuckat_edt_bypass_low_internal_burnin_watchdog_cap_on,[NWP] scan: Burnin,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1uladda0,stuckat_edt_bypass_low_internal_serial_chain,[NWP] scan: edtbyp cont proxy,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1uladda0,stuckat_edt_bypass_low_internal_serial_scan,[NWP] scan: edtbyp stuckat proxy,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1uladda0,stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1uladda0,stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1uladda0,stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1uladda1,atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Stack Level,pard2d1uladda1,d2d1_retarget_atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Stack Level,pard2d1uladda1,d2d1_retarget_stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,PASS,Sebastian Porras,nio_d2d-a0-26ww49b
+Stack Level,pard2d1uladda1,d2d1_retarget_stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Stack Level,pard2d1uladda1,d2d1_retarget_stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1uladda1,pard2d1uladda1_ub_i_ult_scan_ctlr_stuckat_edt_bypass_low_internal_scandump,[NWP] scan: scandump,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1uladda1,ssn_continuity,[NWP] SSN: continuity,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1uladda1,stuckat_edt_bypass_low_internal_burnin_watchdog_cap_on,[NWP] scan: Burnin,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1uladda1,stuckat_edt_bypass_low_internal_serial_chain,[NWP] scan: edtbyp cont proxy,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1uladda1,stuckat_edt_bypass_low_internal_serial_scan,[NWP] scan: edtbyp stuckat proxy,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1uladda1,stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1uladda1,stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
+Partition Level,pard2d1uladda1,stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,PASS,SathyahX Sv,nio_d2d-a0-26ww49b
 Stack Level,memstack,ssn_continuity,[NWP] SSN: continuity,PASS,Sebastian Porras,nio_mc-a0-26ww50c
 Partition Level,pardfi,atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,PASS,Mauricio Segura,nio_mc-a0-26ww50c
 Partition Level,pardfi,atspeed_edt_edt_low_internal_sih_loopback,[NWP] SIH case val,PASS,Diego Matamoros,nio_mc-a0-26ww50c
@@ -1838,19 +1838,25 @@ Stack Level,parmioasf_uio_0,uio_a_0_retarget_atspeed_edt_edt_low_internal_serial
 Stack Level,parmioasf_uio_0,uio_a_0_retarget_stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,PASS,Sebastian Porras,nio_uio-a0-26ww50b
 Stack Level,parmioasf_uio_0,uio_a_0_retarget_stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,PASS,Mauricio Segura,nio_uio-a0-26ww50b
 Stack Level,parmioasf_uio_0,uio_a_0_retarget_stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,PASS,Mauricio Segura,nio_uio-a0-26ww50b
-Partition Level,parmioasf_uio_1,atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmioasf_uio_1,scan_ctlr_stuckat_edt_bypass_low_internal_scandump,[NWP] scan: scandump,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmioasf_uio_1,ssn_continuity,[NWP] SSN: continuity,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmioasf_uio_1,stuckat_edt_bypass_low_internal_burnin_watchdog_cap_on,[NWP] scan: Burnin,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmioasf_uio_1,stuckat_edt_bypass_low_internal_serial_chain,[NWP] scan: edtbyp cont proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmioasf_uio_1,stuckat_edt_bypass_low_internal_serial_scan,[NWP] scan: edtbyp stuckat proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmioasf_uio_1,stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmioasf_uio_1,stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmioasf_uio_1,stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmioasf_uio_1,uio_1_retarget_atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmioasf_uio_1,uio_1_retarget_stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,NOT_LAUNCHED,Sebastian Porras,nio_uio-a0-26ww50b
-Stack Level,parmioasf_uio_1,uio_1_retarget_stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmioasf_uio_1,uio_1_retarget_stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmioasf_uio_1,atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmioasf_uio_1,atspeed_edt_edt_low_internal_sti_loopback,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmioasf_uio_1,atspeed_edt_edt_low_internal_sti_serial_chain,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmioasf_uio_1,atspeed_edt_edt_low_internal_sti_serial_scan,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmioasf_uio_1,parmioasf_uio_1_ub_i_ult_scan_ctlr_stuckat_edt_bypass_low_internal_scandump,[NWP] scan: scandump,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmioasf_uio_1,ssn_continuity,[NWP] SSN: continuity,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmioasf_uio_1,stuckat_edt_bypass_low_internal_burnin_watchdog_cap_on,[NWP] scan: Burnin,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmioasf_uio_1,stuckat_edt_bypass_low_internal_serial_chain,[NWP] scan: edtbyp cont proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmioasf_uio_1,stuckat_edt_bypass_low_internal_serial_scan,[NWP] scan: edtbyp stuckat proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmioasf_uio_1,stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmioasf_uio_1,stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmioasf_uio_1,stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmioasf_uio_1,stuckat_edt_edt_low_internal_sti_loopback,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmioasf_uio_1,stuckat_edt_edt_low_internal_sti_serial_chain,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmioasf_uio_1,stuckat_edt_edt_low_internal_sti_serial_scan,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Stack Level,parmioasf_uio_1,uio_e_retarget_atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,parmioasf_uio_1,uio_e_retarget_stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,PASS,Sebastian Porras,nio_uio-a0-26ww50b
+Stack Level,parmioasf_uio_1,uio_e_retarget_stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,parmioasf_uio_1,uio_e_retarget_stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
 Partition Level,parmiocpc_uio_0,atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,PASS,Mauricio Segura,nio_uio-a0-26ww50b
 Partition Level,parmiocpc_uio_0,atspeed_edt_edt_low_internal_sti_loopback,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
 Partition Level,parmiocpc_uio_0,atspeed_edt_edt_low_internal_sti_serial_chain,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
@@ -1940,19 +1946,25 @@ Stack Level,parmiofblprxfcrarbmux_uio_0,uio_a_0_retarget_atspeed_edt_edt_low_int
 Stack Level,parmiofblprxfcrarbmux_uio_0,uio_a_0_retarget_stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,NOT_LAUNCHED,Sebastian Porras,nio_uio-a0-26ww50b
 Stack Level,parmiofblprxfcrarbmux_uio_0,uio_a_0_retarget_stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,NOT_LAUNCHED,Emmanuel Araya,nio_uio-a0-26ww50b
 Stack Level,parmiofblprxfcrarbmux_uio_0,uio_a_0_retarget_stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,NOT_LAUNCHED,Emmanuel Araya,nio_uio-a0-26ww50b
-Partition Level,parmiofblprxfcrarbmux_uio_1,atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiofblprxfcrarbmux_uio_1,scan_ctlr_stuckat_edt_bypass_low_internal_scandump,[NWP] scan: scandump,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiofblprxfcrarbmux_uio_1,ssn_continuity,[NWP] SSN: continuity,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiofblprxfcrarbmux_uio_1,stuckat_edt_bypass_low_internal_burnin_watchdog_cap_on,[NWP] scan: Burnin,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiofblprxfcrarbmux_uio_1,stuckat_edt_bypass_low_internal_serial_chain,[NWP] scan: edtbyp cont proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiofblprxfcrarbmux_uio_1,stuckat_edt_bypass_low_internal_serial_scan,[NWP] scan: edtbyp stuckat proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiofblprxfcrarbmux_uio_1,stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiofblprxfcrarbmux_uio_1,stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiofblprxfcrarbmux_uio_1,stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmiofblprxfcrarbmux_uio_1,uio_1_retarget_atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmiofblprxfcrarbmux_uio_1,uio_1_retarget_stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,NOT_LAUNCHED,Sebastian Porras,nio_uio-a0-26ww50b
-Stack Level,parmiofblprxfcrarbmux_uio_1,uio_1_retarget_stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmiofblprxfcrarbmux_uio_1,uio_1_retarget_stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblprxfcrarbmux_uio_1,atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblprxfcrarbmux_uio_1,atspeed_edt_edt_low_internal_sti_loopback,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmiofblprxfcrarbmux_uio_1,atspeed_edt_edt_low_internal_sti_serial_chain,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmiofblprxfcrarbmux_uio_1,atspeed_edt_edt_low_internal_sti_serial_scan,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmiofblprxfcrarbmux_uio_1,parmiofblprxfcrarbmux_uio_1_ub_i_ult_scan_ctlr_stuckat_edt_bypass_low_internal_scandump,[NWP] scan: scandump,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblprxfcrarbmux_uio_1,ssn_continuity,[NWP] SSN: continuity,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblprxfcrarbmux_uio_1,stuckat_edt_bypass_low_internal_burnin_watchdog_cap_on,[NWP] scan: Burnin,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblprxfcrarbmux_uio_1,stuckat_edt_bypass_low_internal_serial_chain,[NWP] scan: edtbyp cont proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblprxfcrarbmux_uio_1,stuckat_edt_bypass_low_internal_serial_scan,[NWP] scan: edtbyp stuckat proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblprxfcrarbmux_uio_1,stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblprxfcrarbmux_uio_1,stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblprxfcrarbmux_uio_1,stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblprxfcrarbmux_uio_1,stuckat_edt_edt_low_internal_sti_loopback,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmiofblprxfcrarbmux_uio_1,stuckat_edt_edt_low_internal_sti_serial_chain,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmiofblprxfcrarbmux_uio_1,stuckat_edt_edt_low_internal_sti_serial_scan,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Stack Level,parmiofblprxfcrarbmux_uio_1,uio_e_retarget_atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,parmiofblprxfcrarbmux_uio_1,uio_e_retarget_stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,PASS,Sebastian Porras,nio_uio-a0-26ww50b
+Stack Level,parmiofblprxfcrarbmux_uio_1,uio_e_retarget_stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,parmiofblprxfcrarbmux_uio_1,uio_e_retarget_stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
 Partition Level,parmiofblptx,atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,PASS,Mario Alpizar,nio_uio-a0-26ww50b
 Partition Level,parmiofblptx,atspeed_edt_edt_low_internal_sti_loopback,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
 Partition Level,parmiofblptx,atspeed_edt_edt_low_internal_sti_serial_chain,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
@@ -1985,19 +1997,25 @@ Stack Level,parmiofblptx_uio_0,uio_a_0_retarget_atspeed_edt_edt_low_internal_ser
 Stack Level,parmiofblptx_uio_0,uio_a_0_retarget_stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,NOT_LAUNCHED,Sebastian Porras,nio_uio-a0-26ww50b
 Stack Level,parmiofblptx_uio_0,uio_a_0_retarget_stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,NOT_LAUNCHED,Mario Alpizar,nio_uio-a0-26ww50b
 Stack Level,parmiofblptx_uio_0,uio_a_0_retarget_stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,NOT_LAUNCHED,Mario Alpizar,nio_uio-a0-26ww50b
-Partition Level,parmiofblptx_uio_1,atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiofblptx_uio_1,scan_ctlr_stuckat_edt_bypass_low_internal_scandump,[NWP] scan: scandump,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiofblptx_uio_1,ssn_continuity,[NWP] SSN: continuity,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiofblptx_uio_1,stuckat_edt_bypass_low_internal_burnin_watchdog_cap_on,[NWP] scan: Burnin,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiofblptx_uio_1,stuckat_edt_bypass_low_internal_serial_chain,[NWP] scan: edtbyp cont proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiofblptx_uio_1,stuckat_edt_bypass_low_internal_serial_scan,[NWP] scan: edtbyp stuckat proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiofblptx_uio_1,stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiofblptx_uio_1,stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiofblptx_uio_1,stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmiofblptx_uio_1,uio_1_retarget_atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmiofblptx_uio_1,uio_1_retarget_stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,NOT_LAUNCHED,Sebastian Porras,nio_uio-a0-26ww50b
-Stack Level,parmiofblptx_uio_1,uio_1_retarget_stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmiofblptx_uio_1,uio_1_retarget_stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblptx_uio_1,atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblptx_uio_1,atspeed_edt_edt_low_internal_sti_loopback,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmiofblptx_uio_1,atspeed_edt_edt_low_internal_sti_serial_chain,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmiofblptx_uio_1,atspeed_edt_edt_low_internal_sti_serial_scan,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmiofblptx_uio_1,parmiofblptx_uio_1_ub_i_ult_scan_ctlr_stuckat_edt_bypass_low_internal_scandump,[NWP] scan: scandump,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblptx_uio_1,ssn_continuity,[NWP] SSN: continuity,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblptx_uio_1,stuckat_edt_bypass_low_internal_burnin_watchdog_cap_on,[NWP] scan: Burnin,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblptx_uio_1,stuckat_edt_bypass_low_internal_serial_chain,[NWP] scan: edtbyp cont proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblptx_uio_1,stuckat_edt_bypass_low_internal_serial_scan,[NWP] scan: edtbyp stuckat proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblptx_uio_1,stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblptx_uio_1,stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblptx_uio_1,stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblptx_uio_1,stuckat_edt_edt_low_internal_sti_loopback,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmiofblptx_uio_1,stuckat_edt_edt_low_internal_sti_serial_chain,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmiofblptx_uio_1,stuckat_edt_edt_low_internal_sti_serial_scan,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Stack Level,parmiofblptx_uio_1,uio_e_retarget_atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,parmiofblptx_uio_1,uio_e_retarget_stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,PASS,Sebastian Porras,nio_uio-a0-26ww50b
+Stack Level,parmiofblptx_uio_1,uio_e_retarget_stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,parmiofblptx_uio_1,uio_e_retarget_stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
 Partition Level,parmiofblpvnpipeac_uio_0,atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,FAIL,Emmanuel Araya,nio_uio-a0-26ww50b
 Partition Level,parmiofblpvnpipeac_uio_0,atspeed_edt_edt_low_internal_sti_loopback,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
 Partition Level,parmiofblpvnpipeac_uio_0,atspeed_edt_edt_low_internal_sti_serial_chain,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
@@ -2017,19 +2035,25 @@ Stack Level,parmiofblpvnpipeac_uio_0,uio_a_0_retarget_atspeed_edt_edt_low_intern
 Stack Level,parmiofblpvnpipeac_uio_0,uio_a_0_retarget_stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,PASS,Sebastian Porras,nio_uio-a0-26ww50b
 Stack Level,parmiofblpvnpipeac_uio_0,uio_a_0_retarget_stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,PASS,Emmanuel Araya,nio_uio-a0-26ww50b
 Stack Level,parmiofblpvnpipeac_uio_0,uio_a_0_retarget_stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,PASS,Emmanuel Araya,nio_uio-a0-26ww50b
-Partition Level,parmiofblpvnpipeac_uio_1,atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiofblpvnpipeac_uio_1,scan_ctlr_stuckat_edt_bypass_low_internal_scandump,[NWP] scan: scandump,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiofblpvnpipeac_uio_1,ssn_continuity,[NWP] SSN: continuity,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiofblpvnpipeac_uio_1,stuckat_edt_bypass_low_internal_burnin_watchdog_cap_on,[NWP] scan: Burnin,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiofblpvnpipeac_uio_1,stuckat_edt_bypass_low_internal_serial_chain,[NWP] scan: edtbyp cont proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiofblpvnpipeac_uio_1,stuckat_edt_bypass_low_internal_serial_scan,[NWP] scan: edtbyp stuckat proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiofblpvnpipeac_uio_1,stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiofblpvnpipeac_uio_1,stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiofblpvnpipeac_uio_1,stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmiofblpvnpipeac_uio_1,uio_1_retarget_atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmiofblpvnpipeac_uio_1,uio_1_retarget_stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,NOT_LAUNCHED,Sebastian Porras,nio_uio-a0-26ww50b
-Stack Level,parmiofblpvnpipeac_uio_1,uio_1_retarget_stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmiofblpvnpipeac_uio_1,uio_1_retarget_stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblpvnpipeac_uio_1,atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblpvnpipeac_uio_1,atspeed_edt_edt_low_internal_sti_loopback,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmiofblpvnpipeac_uio_1,atspeed_edt_edt_low_internal_sti_serial_chain,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmiofblpvnpipeac_uio_1,atspeed_edt_edt_low_internal_sti_serial_scan,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmiofblpvnpipeac_uio_1,parmiofblpvnpipeac_uio_1_ub_i_ult_scan_ctlr_stuckat_edt_bypass_low_internal_scandump,[NWP] scan: scandump,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblpvnpipeac_uio_1,ssn_continuity,[NWP] SSN: continuity,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblpvnpipeac_uio_1,stuckat_edt_bypass_low_internal_burnin_watchdog_cap_on,[NWP] scan: Burnin,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblpvnpipeac_uio_1,stuckat_edt_bypass_low_internal_serial_chain,[NWP] scan: edtbyp cont proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblpvnpipeac_uio_1,stuckat_edt_bypass_low_internal_serial_scan,[NWP] scan: edtbyp stuckat proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblpvnpipeac_uio_1,stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblpvnpipeac_uio_1,stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblpvnpipeac_uio_1,stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiofblpvnpipeac_uio_1,stuckat_edt_edt_low_internal_sti_loopback,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmiofblpvnpipeac_uio_1,stuckat_edt_edt_low_internal_sti_serial_chain,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmiofblpvnpipeac_uio_1,stuckat_edt_edt_low_internal_sti_serial_scan,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Stack Level,parmiofblpvnpipeac_uio_1,uio_e_retarget_atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,parmiofblpvnpipeac_uio_1,uio_e_retarget_stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,PASS,Sebastian Porras,nio_uio-a0-26ww50b
+Stack Level,parmiofblpvnpipeac_uio_1,uio_e_retarget_stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,parmiofblpvnpipeac_uio_1,uio_e_retarget_stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
 Partition Level,parmiohap_uio_0,atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,PASS,Mario Alpizar,nio_uio-a0-26ww50b
 Partition Level,parmiohap_uio_0,atspeed_edt_edt_low_internal_sti_loopback,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
 Partition Level,parmiohap_uio_0,atspeed_edt_edt_low_internal_sti_serial_chain,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
@@ -2112,19 +2136,31 @@ Stack Level,parmiomisc_uio_0,uio_a_0_retarget_atspeed_edt_edt_low_internal_seria
 Stack Level,parmiomisc_uio_0,uio_a_0_retarget_stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,PASS,Sebastian Porras,nio_uio-a0-26ww50b
 Stack Level,parmiomisc_uio_0,uio_a_0_retarget_stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
 Stack Level,parmiomisc_uio_0,uio_a_0_retarget_stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiomisc_uio_1,atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiomisc_uio_1,scan_ctlr_stuckat_edt_bypass_low_internal_scandump,[NWP] scan: scandump,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiomisc_uio_1,ssn_continuity,[NWP] SSN: continuity,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiomisc_uio_1,stuckat_edt_bypass_low_internal_burnin_watchdog_cap_on,[NWP] scan: Burnin,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiomisc_uio_1,stuckat_edt_bypass_low_internal_serial_chain,[NWP] scan: edtbyp cont proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiomisc_uio_1,stuckat_edt_bypass_low_internal_serial_scan,[NWP] scan: edtbyp stuckat proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiomisc_uio_1,stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiomisc_uio_1,stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiomisc_uio_1,stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmiomisc_uio_1,uio_1_retarget_atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmiomisc_uio_1,uio_1_retarget_stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,NOT_LAUNCHED,Sebastian Porras,nio_uio-a0-26ww50b
-Stack Level,parmiomisc_uio_1,uio_1_retarget_stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmiomisc_uio_1,uio_1_retarget_stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiomisc_uio_1,atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiomisc_uio_1,atspeed_edt_edt_low_internal_sih_loopback,[NWP] SIH case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmiomisc_uio_1,atspeed_edt_edt_low_internal_sih_serial_chain,[NWP] SIH case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmiomisc_uio_1,atspeed_edt_edt_low_internal_sih_serial_scan,[NWP] SIH case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmiomisc_uio_1,atspeed_edt_edt_low_internal_sti_loopback,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmiomisc_uio_1,atspeed_edt_edt_low_internal_sti_serial_chain,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmiomisc_uio_1,atspeed_edt_edt_low_internal_sti_serial_scan,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmiomisc_uio_1,parmiomisc_uio_1_ub_i_ult_scan_ctlr_stuckat_edt_bypass_low_internal_scandump,[NWP] scan: scandump,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiomisc_uio_1,ssn_continuity,[NWP] SSN: continuity,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiomisc_uio_1,stuckat_edt_bypass_low_internal_burnin_watchdog_cap_on,[NWP] scan: Burnin,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiomisc_uio_1,stuckat_edt_bypass_low_internal_serial_chain,[NWP] scan: edtbyp cont proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiomisc_uio_1,stuckat_edt_bypass_low_internal_serial_scan,[NWP] scan: edtbyp stuckat proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiomisc_uio_1,stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiomisc_uio_1,stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiomisc_uio_1,stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiomisc_uio_1,stuckat_edt_edt_low_internal_sih_loopback,[NWP] SIH case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmiomisc_uio_1,stuckat_edt_edt_low_internal_sih_serial_chain,[NWP] SIH case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmiomisc_uio_1,stuckat_edt_edt_low_internal_sih_serial_scan,[NWP] SIH case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmiomisc_uio_1,stuckat_edt_edt_low_internal_sti_loopback,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmiomisc_uio_1,stuckat_edt_edt_low_internal_sti_serial_chain,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmiomisc_uio_1,stuckat_edt_edt_low_internal_sti_serial_scan,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Stack Level,parmiomisc_uio_1,uio_e_retarget_atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,parmiomisc_uio_1,uio_e_retarget_stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,PASS,Sebastian Porras,nio_uio-a0-26ww50b
+Stack Level,parmiomisc_uio_1,uio_e_retarget_stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,parmiomisc_uio_1,uio_e_retarget_stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
 Partition Level,parmiootc_uio_0,atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,PASS,Mauricio Segura,nio_uio-a0-26ww50b
 Partition Level,parmiootc_uio_0,atspeed_edt_edt_low_internal_sti_loopback,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
 Partition Level,parmiootc_uio_0,atspeed_edt_edt_low_internal_sti_serial_chain,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
@@ -2220,19 +2256,25 @@ Stack Level,parmiopcie6ttidecee_uio_0,uio_a_0_retarget_atspeed_edt_edt_low_inter
 Stack Level,parmiopcie6ttidecee_uio_0,uio_a_0_retarget_stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,PASS,Sebastian Porras,nio_uio-a0-26ww50b
 Stack Level,parmiopcie6ttidecee_uio_0,uio_a_0_retarget_stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,PASS,Emmanuel Araya,nio_uio-a0-26ww50b
 Stack Level,parmiopcie6ttidecee_uio_0,uio_a_0_retarget_stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,PASS,Emmanuel Araya,nio_uio-a0-26ww50b
-Partition Level,parmiopcie6ttidecee_uio_1,atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiopcie6ttidecee_uio_1,scan_ctlr_stuckat_edt_bypass_low_internal_scandump,[NWP] scan: scandump,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiopcie6ttidecee_uio_1,ssn_continuity,[NWP] SSN: continuity,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiopcie6ttidecee_uio_1,stuckat_edt_bypass_low_internal_burnin_watchdog_cap_on,[NWP] scan: Burnin,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiopcie6ttidecee_uio_1,stuckat_edt_bypass_low_internal_serial_chain,[NWP] scan: edtbyp cont proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiopcie6ttidecee_uio_1,stuckat_edt_bypass_low_internal_serial_scan,[NWP] scan: edtbyp stuckat proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiopcie6ttidecee_uio_1,stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiopcie6ttidecee_uio_1,stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmiopcie6ttidecee_uio_1,stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmiopcie6ttidecee_uio_1,uio_1_retarget_atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmiopcie6ttidecee_uio_1,uio_1_retarget_stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,NOT_LAUNCHED,Sebastian Porras,nio_uio-a0-26ww50b
-Stack Level,parmiopcie6ttidecee_uio_1,uio_1_retarget_stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmiopcie6ttidecee_uio_1,uio_1_retarget_stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiopcie6ttidecee_uio_1,atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiopcie6ttidecee_uio_1,atspeed_edt_edt_low_internal_sti_loopback,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmiopcie6ttidecee_uio_1,atspeed_edt_edt_low_internal_sti_serial_chain,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmiopcie6ttidecee_uio_1,atspeed_edt_edt_low_internal_sti_serial_scan,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmiopcie6ttidecee_uio_1,parmiopcie6ttidecee_uio_1_ub_i_ult_scan_ctlr_stuckat_edt_bypass_low_internal_scandump,[NWP] scan: scandump,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiopcie6ttidecee_uio_1,ssn_continuity,[NWP] SSN: continuity,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiopcie6ttidecee_uio_1,stuckat_edt_bypass_low_internal_burnin_watchdog_cap_on,[NWP] scan: Burnin,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiopcie6ttidecee_uio_1,stuckat_edt_bypass_low_internal_serial_chain,[NWP] scan: edtbyp cont proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiopcie6ttidecee_uio_1,stuckat_edt_bypass_low_internal_serial_scan,[NWP] scan: edtbyp stuckat proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiopcie6ttidecee_uio_1,stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiopcie6ttidecee_uio_1,stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiopcie6ttidecee_uio_1,stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmiopcie6ttidecee_uio_1,stuckat_edt_edt_low_internal_sti_loopback,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmiopcie6ttidecee_uio_1,stuckat_edt_edt_low_internal_sti_serial_chain,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmiopcie6ttidecee_uio_1,stuckat_edt_edt_low_internal_sti_serial_scan,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Stack Level,parmiopcie6ttidecee_uio_1,uio_e_retarget_atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,parmiopcie6ttidecee_uio_1,uio_e_retarget_stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,PASS,Sebastian Porras,nio_uio-a0-26ww50b
+Stack Level,parmiopcie6ttidecee_uio_1,uio_e_retarget_stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,parmiopcie6ttidecee_uio_1,uio_e_retarget_stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
 Partition Level,parmiostaticmux_uio_0,atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,PASS,Mario Alpizar,nio_uio-a0-26ww50b
 Partition Level,parmiostaticmux_uio_0,atspeed_edt_edt_low_internal_sti_loopback,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
 Partition Level,parmiostaticmux_uio_0,atspeed_edt_edt_low_internal_sti_serial_chain,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
@@ -2271,18 +2313,24 @@ Stack Level,parmioula_uio_0,uio_a_0_retarget_atspeed_edt_edt_low_internal_serial
 Stack Level,parmioula_uio_0,uio_a_0_retarget_stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,PASS,Sebastian Porras,nio_uio-a0-26ww50b
 Stack Level,parmioula_uio_0,uio_a_0_retarget_stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,PASS,Mauricio Segura,nio_uio-a0-26ww50b
 Stack Level,parmioula_uio_0,uio_a_0_retarget_stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,PASS,Mauricio Segura,nio_uio-a0-26ww50b
-Partition Level,parmioula_uio_1,atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmioula_uio_1,scan_ctlr_stuckat_edt_bypass_low_internal_scandump,[NWP] scan: scandump,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmioula_uio_1,ssn_continuity,[NWP] SSN: continuity,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmioula_uio_1,stuckat_edt_bypass_low_internal_burnin_watchdog_cap_on,[NWP] scan: Burnin,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmioula_uio_1,stuckat_edt_bypass_low_internal_serial_chain,[NWP] scan: edtbyp cont proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmioula_uio_1,stuckat_edt_bypass_low_internal_serial_scan,[NWP] scan: edtbyp stuckat proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmioula_uio_1,stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmioula_uio_1,stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Partition Level,parmioula_uio_1,stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmioula_uio_1,uio_1_retarget_atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmioula_uio_1,uio_1_retarget_stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,NOT_LAUNCHED,Sebastian Porras,nio_uio-a0-26ww50b
-Stack Level,parmioula_uio_1,uio_1_retarget_stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,parmioula_uio_1,uio_1_retarget_stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,NOT_LAUNCHED,SathyahX Sv,nio_uio-a0-26ww50b
-Stack Level,uio_1,ssn_continuity,[NWP] SSN: continuity,NOT_LAUNCHED,Sebastian Porras,nio_uio-a0-26ww50b
+Partition Level,parmioula_uio_1,atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmioula_uio_1,atspeed_edt_edt_low_internal_sti_loopback,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmioula_uio_1,atspeed_edt_edt_low_internal_sti_serial_chain,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmioula_uio_1,atspeed_edt_edt_low_internal_sti_serial_scan,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmioula_uio_1,parmioula_uio_1_ub_i_ult_scan_ctlr_stuckat_edt_bypass_low_internal_scandump,[NWP] scan: scandump,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmioula_uio_1,ssn_continuity,[NWP] SSN: continuity,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmioula_uio_1,stuckat_edt_bypass_low_internal_burnin_watchdog_cap_on,[NWP] scan: Burnin,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmioula_uio_1,stuckat_edt_bypass_low_internal_serial_chain,[NWP] scan: edtbyp cont proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmioula_uio_1,stuckat_edt_bypass_low_internal_serial_scan,[NWP] scan: edtbyp stuckat proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmioula_uio_1,stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmioula_uio_1,stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmioula_uio_1,stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Partition Level,parmioula_uio_1,stuckat_edt_edt_low_internal_sti_loopback,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmioula_uio_1,stuckat_edt_edt_low_internal_sti_serial_chain,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Partition Level,parmioula_uio_1,stuckat_edt_edt_low_internal_sti_serial_scan,[NWP] STI case val,PASS,Diego Matamoros,nio_uio-a0-26ww50b
+Stack Level,parmioula_uio_1,uio_e_retarget_atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,parmioula_uio_1,uio_e_retarget_stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,PASS,Sebastian Porras,nio_uio-a0-26ww50b
+Stack Level,parmioula_uio_1,uio_e_retarget_stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
+Stack Level,parmioula_uio_1,uio_e_retarget_stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,PASS,SathyahX Sv,nio_uio-a0-26ww50b
 Stack Level,uio_a_0,ssn_continuity,[NWP] SSN: continuity,PASS,Sebastian Porras,nio_uio-a0-26ww50b
+Stack Level,uio_e,ssn_continuity,[NWP] SSN: continuity,PASS,KalthireddyX Gunasekhar,nio_uio-a0-26ww50b
