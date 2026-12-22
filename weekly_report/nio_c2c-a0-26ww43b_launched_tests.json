@@ -60,5 +60,38 @@
     "parc2cscbra_ijtag_basic_tap_tests_rw_access",
     "parc2cscbra_ijtag_basic_tap_tests_tlr_reset",
     "parc2cscbra_ijtag_basic_tap_tests_user_defined"
-  ]
+  ],
+  "stacklevel": {
+    "feeder_running": false,
+    "launched": [
+      "dft_svf_test_c2c_stack_icl",
+      "dft_svf_test_c2c_stack_parc2cinfra_tap_continuity",
+      "dft_svf_test_c2c_stack_parc2cinfra_tap_reset",
+      "dft_svf_test_c2c_stack_parc2cinfra_tap_rw_access",
+      "dft_svf_test_c2c_stack_parc2clink_tap_continuity",
+      "dft_svf_test_c2c_stack_parc2clink_tap_reset",
+      "dft_svf_test_c2c_stack_parc2clink_tap_rw_access",
+      "dft_svf_test_c2c_stack_parc2cmhub_tap_continuity",
+      "dft_svf_test_c2c_stack_parc2cmhub_tap_reset",
+      "dft_svf_test_c2c_stack_parc2cmhub_tap_rw_access",
+      "dft_svf_test_c2c_stack_parc2cscbra_tap_continuity",
+      "dft_svf_test_c2c_stack_parc2cscbra_tap_reset",
+      "dft_svf_test_c2c_stack_parc2cscbra_tap_rw_access"
+    ],
+    "launched_svf": [
+      "c2c_stack_ijtag_basic_tap_tests",
+      "c2c_stack_parc2cinfra_ijtag_basic_tap_tests_continuity",
+      "c2c_stack_parc2cinfra_ijtag_basic_tap_tests_reset",
+      "c2c_stack_parc2cinfra_ijtag_basic_tap_tests_rw_access",
+      "c2c_stack_parc2clink_ijtag_basic_tap_tests_continuity",
+      "c2c_stack_parc2clink_ijtag_basic_tap_tests_reset",
+      "c2c_stack_parc2clink_ijtag_basic_tap_tests_rw_access",
+      "c2c_stack_parc2cmhub_ijtag_basic_tap_tests_continuity",
+      "c2c_stack_parc2cmhub_ijtag_basic_tap_tests_reset",
+      "c2c_stack_parc2cmhub_ijtag_basic_tap_tests_rw_access",
+      "c2c_stack_parc2cscbra_ijtag_basic_tap_tests_continuity",
+      "c2c_stack_parc2cscbra_ijtag_basic_tap_tests_reset",
+      "c2c_stack_parc2cscbra_ijtag_basic_tap_tests_rw_access"
+    ]
+  }
 }

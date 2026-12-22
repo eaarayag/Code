@@ -129,5 +129,18 @@
     "pard2d1uladda1_stuckat_edt_edt_low_internal_pard2d1uladda1_ub_pard2d1uladda1_rtl2_tessent_ssn_scan_host_ssh_inst_on_chip_compare",
     "pard2d1uladda1_stuckat_edt_edt_low_internal_serial_chain",
     "pard2d1uladda1_stuckat_edt_edt_low_internal_serial_scan"
-  ]
+  ],
+  "stacklevel": {
+    "feeder_running": false,
+    "launched": [
+      "dft_svf_test_avery_d2d1_basic_tap_continuity",
+      "dft_svf_test_avery_d2d1_basic_tap_reset",
+      "dft_svf_test_avery_d2d1_basic_tap_rw"
+    ],
+    "launched_svf": [
+      "d2d1_ijtag_basic_tap_tests_continuity",
+      "d2d1_ijtag_basic_tap_tests_reset",
+      "d2d1_ijtag_basic_tap_tests_rw_access"
+    ]
+  }
 }
