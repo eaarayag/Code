@@ -1785,19 +1785,6 @@ Partition Level,parmcmse,stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: ed
 Partition Level,parmcmse,stuckat_edt_edt_low_internal_sti_loopback,[NWP] STI case val,PASS,Diego Matamoros,nio_mc-a0-26ww50c
 Partition Level,parmcmse,stuckat_edt_edt_low_internal_sti_serial_chain,[NWP] STI case val,PASS,Diego Matamoros,nio_mc-a0-26ww50c
 Partition Level,parmcmse,stuckat_edt_edt_low_internal_sti_serial_scan,[NWP] STI case val,PASS,Diego Matamoros,nio_mc-a0-26ww50c
-Partition Level,parmemdfi0,atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,NOT_LAUNCHED,Mauricio Segura,nio_mc-a0-26ww50c
-Stack Level,parmemdfi0,memstack_retarget_atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,NOT_LAUNCHED,Mauricio Segura,nio_mc-a0-26ww50c
-Stack Level,parmemdfi0,memstack_retarget_stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,NOT_LAUNCHED,Sebastian Porras,nio_mc-a0-26ww50c
-Stack Level,parmemdfi0,memstack_retarget_stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,NOT_LAUNCHED,Mauricio Segura,nio_mc-a0-26ww50c
-Stack Level,parmemdfi0,memstack_retarget_stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,NOT_LAUNCHED,Mauricio Segura,nio_mc-a0-26ww50c
-Partition Level,parmemdfi0,scan_ctlr_stuckat_edt_bypass_low_internal_scandump,[NWP] scan: scandump,NOT_LAUNCHED,Mauricio Segura,nio_mc-a0-26ww50c
-Partition Level,parmemdfi0,ssn_continuity,[NWP] SSN: continuity,NOT_LAUNCHED,Sebastian Porras,nio_mc-a0-26ww50c
-Partition Level,parmemdfi0,stuckat_edt_bypass_low_internal_burnin_watchdog_cap_on,[NWP] scan: Burnin,NOT_LAUNCHED,Mauricio Segura,nio_mc-a0-26ww50c
-Partition Level,parmemdfi0,stuckat_edt_bypass_low_internal_serial_chain,[NWP] scan: edtbyp cont proxy,NOT_LAUNCHED,Mauricio Segura,nio_mc-a0-26ww50c
-Partition Level,parmemdfi0,stuckat_edt_bypass_low_internal_serial_scan,[NWP] scan: edtbyp stuckat proxy,NOT_LAUNCHED,Mauricio Segura,nio_mc-a0-26ww50c
-Partition Level,parmemdfi0,stuckat_edt_edt_low_internal_loopback,[NWP] SSN: endpoint loopback,NOT_LAUNCHED,Sebastian Porras,nio_mc-a0-26ww50c
-Partition Level,parmemdfi0,stuckat_edt_edt_low_internal_serial_chain,[NWP] scan: edten cont proxy,NOT_LAUNCHED,Mauricio Segura,nio_mc-a0-26ww50c
-Partition Level,parmemdfi0,stuckat_edt_edt_low_internal_serial_scan,[NWP] scan: edten stuckat proxy,NOT_LAUNCHED,Mauricio Segura,nio_mc-a0-26ww50c
 Partition Level,phy_cluster,atspeed_edt_edt_low_internal_serial_scan,[NWP] scan: edten atspeed proxy,PASS,Bhanu Vattikuti,nio_mc-a0-26ww50c
 Partition Level,phy_cluster,atspeed_edt_edt_low_internal_sti_loopback,[NWP] STI case val,PASS,Diego Matamoros,nio_mc-a0-26ww50c
 Partition Level,phy_cluster,atspeed_edt_edt_low_internal_sti_serial_chain,[NWP] STI case val,PASS,Diego Matamoros,nio_mc-a0-26ww50c
