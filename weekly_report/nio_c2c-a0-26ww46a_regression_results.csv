@@ -63,6 +63,7 @@ parc2cmhub_stuckat_edt_bypass_low_internal_scandump,PASS,PASS
 parc2cscbra_ssn_continuity,PASS,PASS
 c2c_stack_parc2cmhub_ijtag_basic_tap_tests_rw_access,PASS,PASS
 parc2cscbra_stuckat_edt_bypass_low_internal_scandump,PASS,PASS
+parc2cdfd_stuckat_edt_bypass_low_internal_parc2cdfd_ub_parc2cdfd_rtl2_tessent_ssn_scan_host_ssh_inst_on_chip_compare,PASS,PASS
 parc2cinfra_ijtag_basic_tap_tests_tlr_reset,FAIL,"8.23349e+09ps: Mismatch at pin           0 name              JTAG_C0_tdo, Simulated 0, Expected 1"
 parc2cscbra_stuckat_edt_edt_low_internal_serial_scan,PASS,PASS
 parc2cscbra_stuckat_edt_edt_low_internal_loopback,PASS,PASS
@@ -142,8 +143,10 @@ parc2cdfd_ijtag_basic_tap_tests_continuity,PASS,PASS
 c2c_stack_parc2clink_ijtag_basic_tap_tests_continuity,PASS,PASS
 c2c_stack_parc2clink_ijtag_basic_tap_tests_reset,PASS,PASS
 c2c_stack_parc2clink_ijtag_basic_tap_tests_reset,PASS,PASS
+parc2cdfd_atspeed_edt_edt_low_internal_parc2cdfd_ub_parc2cdfd_rtl2_tessent_ssn_scan_host_ssh_inst_on_chip_compare,PASS,PASS
 parc2cmhub_ijtag_basic_tap_tests_rw_access,FAIL,"1.16012e+08ps: Mismatch at pin           0 name IJTAG_IN_C0_scan_out, Simulated 0, Expected 1"
 parc2cscbra4_c2c_stack_retarget_stuckat_edt_edt_low_internal_loopback,PASS,PASS
+parc2cdfd_stuckat_edt_edt_low_internal_parc2cdfd_ub_parc2cdfd_rtl2_tessent_ssn_scan_host_ssh_inst_on_chip_compare,PASS,PASS
 c2c_stack_parc2chip_ijtag_basic_tap_tests_continuity,PASS,PASS
 c2c_stack_parc2cmhub_ijtag_basic_tap_tests_continuity,PASS,PASS
 parc2cscbra1_c2c_stack_retarget_stuckat_edt_edt_low_internal_loopback,PASS,PASS
